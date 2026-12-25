@@ -86,3 +86,12 @@ nav{display:flex;flex-wrap:wrap;gap:1.5rem}nav a{text-decoration:none;color:var(
 .rise{opacity:0;transform:translateY(24px);transition:opacity .7s ease .5s,transform .7s cubic-bezier(.2,.8,.2,1) .5s}
 .rise.is-in{opacity:1;transform:none}
 @media print{.char,.rise{opacity:1;filter:none;transform:none}}
+
+/* real app cards and the work without a store page */
+.green .panel,.blue .panel,.ink .panel,.amber .panel{align-items:flex-end;padding-bottom:0}
+.rows li{display:grid;grid-template-columns:16rem 1fr;gap:.5rem 2rem;border-top:1px solid var(--line);padding-block:1.5rem}
+.rows h4{font:600 1.35rem/1.15 var(--display)}
+.rows p{max-width:66ch}
+.facts{color:var(--soft);margin-top:.5rem}.facts b{color:var(--ink);font-weight:600}
+.vpay{color:var(--soft);border-top:1px solid var(--line);padding-top:1.25rem}.vpay a{margin-left:.75rem}
+@media(max-width:40rem){.rows li{grid-template-columns:1fr}}
